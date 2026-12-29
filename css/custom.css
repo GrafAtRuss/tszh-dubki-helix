@@ -1,0 +1,152 @@
+/**
+ * ТСЖ «Дубки» — Helix Ultimate custom.css
+ * Версия: 2.0.0
+ * Joomla 6 + Helix Ultimate 2.2.x
+ *
+ * Установка: templates/shaper_helixultimate/css/custom.css
+ * или Template Options → Custom Code → Custom CSS.
+ * Настройка дизайна — только через панель Helix Ultimate.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,680&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --dubki-paper: #f3f0e4;
+  --dubki-card: #fbfaf4;
+  --dubki-ink: #173026;
+  --dubki-soft: #3d5246;
+  --dubki-muted: #5e6b62;
+  --dubki-mist: #d5dece;
+  --dubki-line: #d5d0bc;
+  --dubki-leaf: #2f6a3a;
+  --dubki-deep: #1c4630;
+  --dubki-lime: #8fb03a;
+  --dubki-sun: #e2b12a;
+  --dubki-sun-deep: #c99612;
+}
+
+body {
+  background: var(--dubki-paper) !important;
+  color: var(--dubki-ink);
+  font-family: Manrope, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4,
+.sp-page-title,
+.sppb-addon-title,
+.article-header h1,
+.article-header h2,
+.page-header h1 {
+  font-family: Literata, Georgia, serif;
+  color: var(--dubki-ink);
+  font-weight: 680;
+}
+
+a { color: var(--dubki-leaf); }
+a:hover, a:focus { color: var(--dubki-deep); }
+
+::selection {
+  background: var(--dubki-lime);
+  color: var(--dubki-ink);
+}
+
+#sp-top-bar {
+  background: var(--dubki-deep) !important;
+  color: var(--dubki-paper) !important;
+}
+#sp-top-bar a { color: var(--dubki-mist) !important; }
+#sp-top-bar a:hover { color: var(--dubki-sun) !important; }
+
+#sp-header {
+  background: var(--dubki-card) !important;
+  border-bottom: 1px solid var(--dubki-line);
+  box-shadow: none;
+}
+#sp-header.header-sticky {
+  background: color-mix(in srgb, var(--dubki-card) 92%, transparent) !important;
+  backdrop-filter: blur(12px);
+}
+
+.logo img, .logo-image {
+  max-height: 52px;
+  width: auto;
+}
+
+.sp-megamenu-parent > li > a,
+.sp-megamenu-parent > li > span {
+  color: var(--dubki-soft) !important;
+  font-weight: 700;
+}
+.sp-megamenu-parent > li.active > a,
+.sp-megamenu-parent > li:hover > a,
+.sp-megamenu-parent > li.sp-has-child:hover > a {
+  color: var(--dubki-ink) !important;
+  box-shadow: inset 0 -2px 0 var(--dubki-sun);
+}
+
+#offcanvas-toggler > .fa,
+.burger-icon > span { color: var(--dubki-ink); }
+.offcanvas-menu { background: var(--dubki-card) !important; }
+
+.sppb-btn-primary,
+.btn-primary,
+.sppb-btn-primary:focus {
+  background-color: var(--dubki-leaf) !important;
+  border-color: var(--dubki-leaf) !important;
+  color: var(--dubki-card) !important;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.sppb-btn-primary:hover,
+.btn-primary:hover {
+  background-color: var(--dubki-deep) !important;
+  border-color: var(--dubki-deep) !important;
+}
+.sppb-btn-secondary,
+.btn-secondary {
+  background-color: var(--dubki-sun) !important;
+  border-color: var(--dubki-sun) !important;
+  color: var(--dubki-ink) !important;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.sppb-btn-secondary:hover,
+.btn-secondary:hover {
+  background-color: var(--dubki-sun-deep) !important;
+  border-color: var(--dubki-sun-deep) !important;
+}
+
+.sp-module, .card, .article, .blog-item {
+  background: var(--dubki-card);
+  border: 1px solid var(--dubki-line);
+  border-radius: 1rem;
+}
+
+#sp-bottom { background: var(--dubki-paper); }
+#sp-footer,
+#sp-copyright {
+  background: var(--dubki-deep) !important;
+  color: var(--dubki-paper) !important;
+}
+#sp-footer a,
+#sp-copyright a { color: var(--dubki-mist); }
+#sp-footer a:hover,
+#sp-copyright a:hover { color: var(--dubki-sun); }
+#sp-footer .sp-module-title,
+#sp-footer h3 {
+  color: var(--dubki-lime) !important;
+  font-family: Manrope, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+input, select, textarea {
+  border-radius: 0.75rem;
+  border-color: var(--dubki-line);
+  background: var(--dubki-paper);
+  color: var(--dubki-ink);
+}
+
+.breadcrumb { background: transparent; }
+.breadcrumb a { color: var(--dubki-leaf); }
