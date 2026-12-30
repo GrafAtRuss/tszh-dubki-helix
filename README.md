@@ -1,51 +1,50 @@
-# ТСЖ «Дубки» — тема для Helix Ultimate (Joomla 6)
+# ТСЖ «Дубки» — шаблон Helix Ultimate (Joomla 6)
 
-**Версия:** 2.0.0  
-**Дата:** 2026-12-29  
-**Автор репозитория:** GrafAtRuss  
+**Версия:** 3.3.0  
+**Репозиторий:** https://github.com/GrafAtRuss/tszh-dubki-helix  
+**Сайт:** https://tsj-dubki.webtm.ru/
 
-Жёлто-зелёная оболочка сайта товарищества собственников жилья «Дубки»  
-(г. Химки, ул. Лавочкина, д. 13, корпуса).
+Жёлто-зелёный шаблон `tszh_dubki` на базе Helix Ultimate для ТСЖ «Дубки»  
+(Московская область, г. Химки, ул. Лавочкина, д. 13).
 
-## Важно про Helix Ultimate
+## Скачать установочный пакет
 
-Настройка дизайна выполняется **только через панель Helix Ultimate**  
-(Template Options: Basic, Presets, Layout, Menu, Typography, Blog, Custom Code, Advanced).
+**Release с zip ещё нужно создать вручную** (через GitHub UI), затем ссылка будет:
 
-В архив **не** входит сам фреймворк Helix Ultimate. Его нужно установить с сайта JoomShaper (бесплатно, GPLv2+).  
-Этот пакет — логотип, `custom.css`, инструкция по **всем** разделам Helix и данные по объекту.
+https://github.com/GrafAtRuss/tszh-dubki-helix/releases/download/v3.3.0/tszh_dubki-3.3.0.zip
 
-## Состав
+Пока файла в Releases нет — берите архив из чата с Grok: **tszh_dubki-3.3.0.zip**.
 
-```
-tszh-dubki-helix/
-├── VERSION
-├── README.md
-├── css/custom.css
-├── images/logo-oak-leaves.svg
-├── docs/HELIX-SETTINGS.md
-├── docs/SITE-CONTENT.md
-└── settings/README.txt
-```
+### Как выложить Release (один раз)
 
-## Установка
+1. Откройте https://github.com/GrafAtRuss/tszh-dubki-helix/releases/new  
+2. Tag: `v3.3.0`  
+3. Title: `tszh_dubki 3.3.0`  
+4. Attach file: `tszh_dubki-3.3.0.zip`  
+5. Publish release  
 
-1. Joomla 6 + Helix Ultimate (template + system plugin).
-2. Система → Стили шаблонов → shaper_helixultimate → Template Options.
-3. Presets → Custom Style — цвета из docs/HELIX-SETTINGS.md.
-4. Basic → Logo — images/logo-oak-leaves.svg (дубовые листья).
-5. custom.css → templates/shaper_helixultimate/css/custom.css или Custom Code.
-6. Layout / Menu / Typography / Advanced — по чеклисту в docs/HELIX-SETTINGS.md.
-7. Advanced → Export Settings → сохраните JSON в settings/.
+После этого появится прямая ссылка на скачивание.
+
+## Установка в Joomla 6
+
+1. Установите **Helix Ultimate** (template + system plugin) с JoomShaper.  
+2. Стиль по умолчанию временно **Cassiopeia**.  
+3. Удалите старый шаблон `tszh_dubki`, если был.  
+4. Установите `tszh_dubki-3.3.0.zip`.  
+5. Назначьте стиль **tszh_dubki** по умолчанию.  
+6. Template Options → Save, очистите кэш.
+
+Шапка, подвал, логотип и копирайт настраиваются **только** в Template Options Helix (без принудительных перезаписей в index.php).
 
 ## Версии
 
 | Версия | Дата | Изменения |
 |--------|------|-----------|
-| 2.0.0 | 2026-12-29 | Лавочкина 13, логотип дубовые листья, полный чеклист Helix |
+| 3.3.0 | 2026-12-30 | Чистый Helix index.php, custom.css без ломки шапки/подвала, копирайт из настроек |
+| 2.0.0 | 2026-12-29 | Оверлей CSS/логотип (не полный шаблон) |
 | 1.0.0 | 2026-12-28 | Первый макет |
 
 ## Ссылки
 
-- Сайт ТСЖ: https://tsj-dubki.ru/
-- Helix Ultimate: https://www.joomshaper.com/joomla-templates/helixultimate
+- Репозиторий: https://github.com/GrafAtRuss/tszh-dubki-helix  
+- Helix Ultimate: https://www.joomshaper.com/joomla-templates/helixultimate  
